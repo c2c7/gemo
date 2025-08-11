@@ -12,4 +12,5 @@ venv/
 # OS / tools
 .DS_Store
 Thumbs.db
+.idea/
 
